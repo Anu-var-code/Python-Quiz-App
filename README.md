@@ -32,7 +32,9 @@ python Quizz_app.py
 
 ```text
 Python-Quiz-App/
-│
+│## Application Screenshot
+
+![Python Quiz App](quiz-app-screenshot.png)
 ├── Quizz_app.py
 └── README.md
 ```
