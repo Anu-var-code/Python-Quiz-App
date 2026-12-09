@@ -44,4 +44,4 @@ Anushka
 
 ## Application Screenshot
 
-![Python Quiz App](quiz-app-screenshot.png)
+![Python Quiz App](quiz-app-screenshot.png.png)
