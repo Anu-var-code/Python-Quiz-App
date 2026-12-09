@@ -41,3 +41,7 @@ Python-Quiz-App/
 
 ## Author
 Anushka
+
+## Application Screenshot
+
+![Python Quiz App](quiz-app-screenshot.png)
